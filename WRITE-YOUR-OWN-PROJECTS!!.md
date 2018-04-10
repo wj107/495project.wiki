@@ -15,14 +15,13 @@ Next, get some data!  Obviously your own creativity is key here, to get some int
 require(datasets)
 dat<-mtcars
 response.var<-"mpg"
-head(dat)
 ```
 Notice: my response variable is one of the variable names for my data frame.  Be sure to put it in quotes!!
 
 Now, estimate those standard errors!  My response is a quantitative variable, so notice the "continuous" argument I specify.
 
 ```{r}
-se.estimate(dat,response.var,resamples=10,test.pct=0.1,method="both",distrib="continuous")->out
-out
+se.estimate(dat,response.var,resamples=10,
+test.pct=0.1,method="both",distrib="continuous")
 ```
 There you go!  Standard errors, ripe for analysis!  Compare the NN to the GLM and compare to my results.  There's science to be done -- and written about!  Take up a page here and tell the world what you find!!
