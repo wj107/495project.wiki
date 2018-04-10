@@ -4,9 +4,10 @@ I welcome more analysis!  Try other datasets!  Try different train/test splits! 
 
 So, in name of _citizen science_, I have the code for my data analysis below.  First of all, get the se.estimate function I used (and wrote!!) to perform the cross-validation and standard error estimations.
 
-```{r}
+```{r eval=T}
 require(devtools)
 install_github("wj107/SEestimate")
+
 ```
 
 Next, get some data!  Obviously your own creativity is key here, to get some interesting examples, but I'll just use another dataset from R.  The main thing:  make sure you have the data as a data frame, and identify a response variable to predict.
